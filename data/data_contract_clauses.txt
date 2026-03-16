@@ -1,0 +1,65 @@
+SERVICE AGREEMENT CONTRACT
+Between: TechCorp Solutions Pvt. Ltd. (Service Provider)
+And: ClientCo Industries (Client)
+Contract ID: TC-2024-0892
+
+========================================
+CLAUSE 1: SCOPE OF SERVICES
+========================================
+The Service Provider agrees to deliver software development and maintenance services
+as described in Schedule A attached to this agreement.
+Any work outside the defined scope will require a separate written change order.
+The Service Provider reserves the right to decline out-of-scope requests without penalty.
+
+========================================
+CLAUSE 2: PAYMENT TERMS
+========================================
+The Client agrees to pay the Service Provider Rs. 5,00,000 per month.
+Invoices will be raised on the 1st of each month.
+Payment is due within 15 days of invoice date.
+A late payment penalty of 2% per month will be applied on overdue invoices.
+All payments must be made via bank transfer to the account specified in Schedule B.
+
+========================================
+CLAUSE 3: CONFIDENTIALITY
+========================================
+Both parties agree to maintain strict confidentiality of all information shared during
+the course of this agreement.
+Neither party shall disclose proprietary information to any third party without written consent.
+This confidentiality obligation survives the termination of this contract for a period of 3 years.
+
+========================================
+CLAUSE 4: INTELLECTUAL PROPERTY
+========================================
+All deliverables created under this agreement are the exclusive property of the Client
+upon full payment.
+The Service Provider retains rights to any pre-existing tools, frameworks, or libraries
+used in the delivery.
+The Service Provider may use the project as a portfolio reference unless the Client
+requests otherwise in writing.
+
+========================================
+CLAUSE 5: TERMINATION
+========================================
+Either party may terminate this agreement by providing 30 days written notice.
+In the event of a material breach, the non-breaching party may terminate the contract
+immediately upon written notice.
+Upon termination, all outstanding invoices become immediately due and payable.
+The Client must return or destroy all confidential information received from the Service Provider.
+
+========================================
+CLAUSE 6: LIMITATION OF LIABILITY
+========================================
+The Service Provider's total liability under this agreement shall not exceed the total
+fees paid in the 3 months preceding the claim.
+The Service Provider is not liable for indirect, consequential, or incidental damages.
+Force majeure events including natural disasters, pandemics, or government actions
+shall not be considered a breach of contract.
+
+========================================
+CLAUSE 7: DISPUTE RESOLUTION
+========================================
+Any disputes arising from this agreement shall first be resolved through mutual negotiation.
+If negotiation fails within 30 days, the dispute shall be referred to arbitration.
+Arbitration shall be conducted under the rules of the Indian Arbitration and Conciliation Act, 1996.
+The jurisdiction for all legal matters shall be Mumbai, Maharashtra, India.

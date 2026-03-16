@@ -1,0 +1,32 @@
+# Create .gitignore in project root
+New-Item D:\RAG_Project\.gitignore -ItemType File
+```
+
+Add this content to `.gitignore`:
+```
+# .gitignore
+
+# Virtual environment
+venv/
+
+# API Keys — NEVER commit these
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Vector store — too large for GitHub
+vector_store/
+
+# HuggingFace model cache
+D:/huggingface_cache/
+
+# Test files
+test_*.py
+
+# OS files
+.DS_Store
+Thumbs.db
